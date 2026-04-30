@@ -452,14 +452,14 @@ function Contact() {
               <label>Your Name</label>
               <input
                 name="name" value={form.name} onChange={handleChange}
-                placeholder="e.g. Ram" required
+                placeholder="e.g. John Doe" required
               />
             </div>
             <div className="form-group">
               <label>Email Address</label>
               <input
                 type="email" name="email" value={form.email} onChange={handleChange}
-                placeholder="ram@gmail.com" required
+                placeholder="john.doe@gmail.com" required
               />
             </div>
             <div className="form-group">
