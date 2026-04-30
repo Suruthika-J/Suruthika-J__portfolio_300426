@@ -488,7 +488,7 @@ function Footer() {
         <div className="footer-logo">
           <span className="logo-bracket">&lt;</span>JS<span className="logo-bracket">/&gt;</span>
         </div>
-        <p className="footer-copy">© 2026 Suruthika Jegadeesan. Built with React & ♥</p>
+        <p className="footer-copy">© 2026 Suruthika Jegadeesan.</p>
         <div className="footer-socials">
           <a href="mailto:suruthikajegadeesan@gmail.com" aria-label="Email"><FiMail /></a>
           <a href="https://github.com/Suruthika-J" target="_blank" rel="noreferrer" aria-label="GitHub"><FiGithub /></a>
